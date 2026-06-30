@@ -1,0 +1,7 @@
+mediapipe
+opencv-python
+numpy
+
+# Also required: the hand-landmark model bundle must be at models/hand_landmarker.task
+# Download it with:
+#   python -c "import urllib.request, os; os.makedirs('models',exist_ok=True); urllib.request.urlretrieve('https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task','models/hand_landmarker.task')"
